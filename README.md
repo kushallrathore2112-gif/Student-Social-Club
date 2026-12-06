@@ -1,9 +1,5 @@
 # Student Club Membership & Event Budget
 
-**Project ID:** P153  
-**Domain:** College Administration  
-**Difficulty:** Medium
-
 ## Description
 
 This console application demonstrates object-oriented programming concepts for managing a college club and planning an event budget.
@@ -49,21 +45,7 @@ Creates clubs, adds members, calculates budgets, demonstrates deep copying, and 
 - A C++ compiler with C++17 support
 - A terminal or command prompt
 
-## Compile and Run
 
-On macOS or Linux:
-
-```bash
-g++ -std=c++17 main.cpp -o main
-./main
-```
-
-On Windows with MinGW:
-
-```bash
-g++ -std=c++17 main.cpp -o main.exe
-main.exe
-```
 
 ## Demonstration
 
